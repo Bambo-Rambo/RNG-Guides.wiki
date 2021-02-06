@@ -25,7 +25,7 @@ That's what normal wild RNG is and that's why it's pretty much the trickiest kin
 
 # **Getting Started**
 
-First you need to find a frame that satisfies your requirements using the reseed method. When you find one, right click on it and **Set as Target Frame**. If you aim for a shiny and have the shiny charm, you have 3 possible identical frames to aim for so the even/odd frame will not be an issue. I am gonna RNG a super size Pumpkaboo [(slot 12)](https://sites.google.com/site/pokemonslots/gen-vi/x) at Route 16 and I had already saved in the appropriate spot. 
+First choose ‘’Normal Wild‘’ category in the 3DS RNG Tool and use the reseed method to find a frame that satisfies your requirements. When you find it, right click on it and **Set as Target Frame**. If you aim for a shiny and have the shiny charm, you have 3 possible identical frames to aim for so the even/odd frame issue will not be a thing. I am gonna RNG a super size Pumpkaboo [(slot 12)](https://sites.google.com/site/pokemonslots/gen-vi/x) at Route 16 and I had already saved in the appropriate spot. 
 
 ![](https://i.imgur.com/eGELNUh.png)
 
