@@ -59,7 +59,7 @@ Enct? is 4 (<13 which is the encounter rate so it becomes yellow and will actual
 
 # **Manipulating the TinyMT**
 
-If you already know how to do this, you can skip to ‘’Advancing to the target frame, hitting our target Pokemon‘’
+If you already know how to do this, you can skip to [‘’Advancing to the target frame, hitting our target Pokemon‘’](https://github.com/Bambo-Rambo/RNG-Guides/wiki/Normal-Wild-RNG---Generation-6#advancing-to-the-target-frame-hitting-our-target-pokemon)
 
 (Before doing anything, make sure you have got rid of the cooldown that exists after each battle. Take a few steps, 5 for grass and more for caves. In any case I use a whole repel to be sure).
 
@@ -100,6 +100,8 @@ At this point, simply hold **D-pad** in a different direction than the one your 
 
 ![](https://i.imgur.com/pUbLWRe.png)
 ![](https://i.imgur.com/An78lh9.png)
+
+# Different cases
 
 As said above, this setup is wrong for places like caves (X/Y only) and some routes (especially the noisy ones - X/Y only).
 
