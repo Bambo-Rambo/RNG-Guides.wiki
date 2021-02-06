@@ -17,7 +17,7 @@
 
 * It is highly recommended to be very familiar with Friend Safari RNG
 
-*  Memories
+*  Memories do **NOT** affect Normal Wild so no need to worry about them
 
 As you already know, in gen 6, honey and sweet scent are useless in about 90% of the places because they activate hordes. So unless you want/can use Poke Radar or Dexanv, the only way to activate an encounter for a single Pokemon, is to take a step/turn at the right time.
 
