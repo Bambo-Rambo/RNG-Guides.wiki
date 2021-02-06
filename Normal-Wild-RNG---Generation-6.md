@@ -19,23 +19,24 @@
 
 *  Memories do **NOT** affect Normal Wild RNG so no need to worry about them
 
-As you already know, in generation 6, honey and sweet scent are useless in about 90% of the places because they activate hordes. So unless you want/can use Poke Radar or Dexanv, the only way to activate an encounter for a single Pokemon, is to take a step/turn at the right time.
+As you already know, in generation 6, honey and sweet scent are useless in about 90% of the places because they trigger hordes. So unless you want/can use Poke Radar or Dexanv, the only way to activate an encounter for a single Pokemon, is to take a step/turn at the right time. This is especially useful in OR/AS on 3DS since Dexnav has unstable delays that cannot be predicted 100% yet.
 
-That's what normal wild RNG is and that's why it's pretty much the trickiest kind of RNG abuse in generation 6. Also its behavior can vary depending on the location but we are gonna try to cover all possible variants and suggest some useful tips for each case.
+In this guide we are going to see how to trigger an encounter with a single step/turn at the desired frame. Also since Normal Wild's behavior can vary depending on the location, we are gonna try to cover all possible variants and suggest some useful tips for each case.
 
 # **Getting Started**
 
-First choose ‘’Normal Wild‘’ category in the 3DS RNG Tool and use the reseed method to find a frame that satisfies your requirements. When you find it, right click on it and **Set as Target Frame**. If you aim for a shiny and have the shiny charm, you have 3 possible identical frames to aim for so the even/odd frame issue will not be a thing. I am gonna RNG a super size Pumpkaboo [(slot 12)](https://sites.google.com/site/pokemonslots/gen-vi/x) at Route 16 and I had already saved in the appropriate spot. 
+First choose ‘’Normal Wild‘’ category in the 3DS RNG Tool and use the reseed method to find a frame that satisfies your requirements about IVs and shinyness, the rest (species, nature etc) will be manipulated later. When you find it, right click on it and **Set it as Target Frame**. If you aim for a shiny and have the shiny charm, you have 3 possible identical frames to aim for so the even/odd frame issue won't cause any trouble. I am gonna RNG a super size Pumpkaboo [(slot 12)](https://sites.google.com/site/pokemonslots/gen-vi/x) at Route 16 and I had already saved in the appropriate spot. 
 
 ![](https://i.imgur.com/eGELNUh.png)
 
-If you are planning on synchronizing the nature, check the ‘’Assume Synced‘’ button to see if syncing will affect the gender. Ιn my case it actually does so my final target will look like this:
+If you are planning on synchronizing the nature (we do this later), check the ‘’Assume Synced‘’ button to see if syncing will affect the gender. Ιn my case it actually does so my final target will look like this:
 
 ![](https://i.imgur.com/WMv2AEH.png)
 
+# **Setting up the tool**
+
 Open the Tiny Timeline Tool and set the Rate to 13 if you are in grass and to 7 everywhere else (caves, route 9, route 17 etc). If your lead's ability is Illuminate, the Rate is 26 for grass and 14 for caves. I am using a synchronizer and my area is grassy so 13 is the number I should set the Rate to.
 
-# **Setting up the tool**
 
 **Very Important: The following steps will only work if you are trying normal wild RNG in the following places:**
 
