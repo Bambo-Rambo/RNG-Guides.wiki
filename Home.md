@@ -1,1 +1,1 @@
-Welcome to the Bambo-Rambo-RNG-Guides wiki!
+Welcome to the RNG-Guides wiki!
