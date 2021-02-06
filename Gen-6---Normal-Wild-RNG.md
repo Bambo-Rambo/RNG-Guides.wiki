@@ -9,21 +9,41 @@
 
 **In game**
 
-•	Repels and Max Repels (Recommended to have both)
+* Repels and Max Repels (Recommended to have both)
 
-•	Shiny Charm (Recommended if going for shinies)
+* Shiny Charm (Recommended if going for shinies)
 
-•	Synchronize in the first slot if you want a specific nature or Illuminate if you don’t care about nature
+* Synchronize in the first slot if you want a specific nature or Illuminate if you don’t care about nature
 
-•	It is highly recommended to be very familiar with Friend Safari RNG
+* It is highly recommended to be very familiar with Friend Safari RNG
 
-Normal wild's RNG behavior can vary depending on the location but we are gonna try to cover all possible variants and suggest some useful tips for each case.
+*  Memories
 
-First you need to find a frame that satisfies your requirements using the reseed method. When you find one, right click on it and **Set as Target Frame**. I am gonna RNG a super size Pumpkaboo (slot 12) at Route 16 and I had already saved in the appropriate spot. 
+As you already know, in gen 6, honey and sweet scent are useless in about 90% of the places because they activate hordes. So unless you want/can use Poke Radar or Dexanv, the only way to activate an encounter for a single Pokemon, is to take a step/turn at the right time.
+
+That's what normal wild RNG is and that's why it's pretty much the trickiest kind of RNG abuse in generation 6. Also its behavior can vary depending on the location but we are gonna try to cover all possible variants and suggest some useful tips for each case.
+
+**Getting Started**
+
+First you need to find a frame that satisfies your requirements using the reseed method. When you find one, right click on it and **Set as Target Frame**. If you aim for a shiny and have the shiny charm, you have 3 possible identical frames to aim for so the even/odd frame will not be an issue. I am gonna RNG a super size Pumpkaboo (slot 12) at Route 16 and I had already saved in the appropriate spot. 
+
+![](https://i.imgur.com/eGELNUh.png)
+
+If you are planning on synchronizing the nature, check the ‘’Assume Synced‘’ button to see if syncing will affect the gender. Ιn my case it actually does so my final target will look like this:
+
+![](https://i.imgur.com/WMv2AEH.png)
 
 Open the Tiny Timeline Tool and set the Rate to 13 if you are in grass and to 7 everywhere else (caves, route 9, route 17 etc). If your lead's ability is Illuminate, the Rate is 26 for grass and 14 for caves. I am using a synchronizer and my area is grassy so 13 is the number I should set the Rate to.
 
 **Setting up the tool**
+
+**Very Important: The following steps will only work if you are trying normal wild RNG in the following places:**
+
+**X/Y: Half of the grassy areas including Route 16, Friend Safari, Route 17 (snow).**
+
+For caves and the rest of the Routes, there is a minor difference to the setup that we 're gonna see later in the guide.
+
+**OR/AS: Everywhere**
 
 Check the ‘’Consider delay’’ button and click ‘’Calibrate’’. If the tool is connected to your console, the NTR Helper will calibrate the TinyMT for you, otherwise you ‘re gonna have to do it manually every time (not recommended).
 
@@ -53,9 +73,9 @@ Pretty close to my target index so that was a decent try. Let's try again. Accor
 
 ![](https://i.imgur.com/X0Rws0t.png)
 
-Success! Frame 435510 matches to the desired index so we are done with the TinyMT part and all we need to do it reach our frame.
+Success! Frame 435510 matches to the desired index so we are done with the TinyMT part and all we need to do is advance to our frame.
 
-**Hitting the target frame**
+**Advancing to the target frame, hitting our target Pokemon**
 
 The difficult part is done but we still need to mind a few things:
 
@@ -65,13 +85,13 @@ The difficult part is done but we still need to mind a few things:
 
 Here is my method on how to avoid these issues and hit the correct frame/index no matter what:
 
-When you get close, freeze the game and keep tapping **select** until you are 10 frames before your target (the X menu is still open). Hold the **X** button and tap **select** 8 times to advance 8 frames. Your screen should look like this in that order:
+When you get close, press **start** and **select** to freeze the game and keep tapping **select** until you are 10 frames before your target, mine is 435510 so I freeze at 435500 **(the X menu is still open)**. Hold the **X** button and tap **select** 8 times to advance 8 frames while slowly closing the menu. The purpose here, is to immediately rotate your character when you get control of it.  Your screen should look like this in that order:
 
-![](https://i.imgur.com/MJcNDi8.png)
-![](https://i.imgur.com/dfpMSgD.png)
-![](https://i.imgur.com/mtWcJoa.png)
-![](https://i.imgur.com/lBreHH2.png) 
-![](https://i.imgur.com/ZIXbrIv.png)
+![](https://i.imgur.com/U73dy5O.png)
+![](https://i.imgur.com/XfDmJrm.png)
+![](https://i.imgur.com/6j4XtG0.png)
+![](https://i.imgur.com/dyMtcmi.png)
+![](https://i.imgur.com/hgnJVxx.png)
 
 
 At this point, simply hold **D-pad** in a different direction than the one your character is looking and tap **A** to make a turn. If everything's done right, you will trigger the encounter at the right frame.
@@ -79,4 +99,12 @@ At this point, simply hold **D-pad** in a different direction than the one your 
 ![](https://i.imgur.com/pUbLWRe.png)
 ![](https://i.imgur.com/An78lh9.png)
 
-More notes to be added soon.
+As said above, this setup is wrong for places like caves (X/Y only) and some routes (especially the noisy ones - X/Y only).
+
+For these locations, you actually hit the next TinyMT index than the one you make a turn in. To see every available TinyMT index, **the ‘’Consider delay’’ button must be UNCHECKED.** So in the following example, making a turn at index 38 (397101-397315) will give me the specs of index 39, so the encounter will be successful and I will get a slot 11 Pokemon with the nature synced:
+
+![](https://i.imgur.com/qWNzHLJ.png)
+
+![](https://i.imgur.com/PGKnjqD.png)
+
+
