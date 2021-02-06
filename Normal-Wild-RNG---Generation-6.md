@@ -3,11 +3,11 @@
 
 **Tools**
 
-•	[3DS RNG Tool](https://github.com/wwwwwwzx/3DSRNGTool/releases/tag/1.0.5)
+* [3DS RNG Tool](https://github.com/wwwwwwzx/3DSRNGTool/releases/tag/1.0.5)
 
-•	[Pcalc for 3DS](https://gbatemp.net/threads/pokecalcntr-for-gen-6-the-rng-tool-suite-for-the-3ds.473221/) or [CitraRNG for Citra Emulator](https://github.com/Admiral-Fish/CitraRNG/releases/tag/v3.1.0)
+* [Pcalc for 3DS](https://gbatemp.net/threads/pokecalcntr-for-gen-6-the-rng-tool-suite-for-the-3ds.473221/) or [CitraRNG for Citra Emulator](https://github.com/Admiral-Fish/CitraRNG/releases/tag/v3.1.0)
 
-**In game**
+# **In game**
 
 * Repels and Max Repels (Recommended to have both)
 
@@ -17,15 +17,15 @@
 
 * It is highly recommended to be very familiar with Friend Safari RNG
 
-*  Memories do **NOT** affect Normal Wild so no need to worry about them
+*  Memories do **NOT** affect Normal Wild RNG so no need to worry about them
 
-As you already know, in gen 6, honey and sweet scent are useless in about 90% of the places because they activate hordes. So unless you want/can use Poke Radar or Dexanv, the only way to activate an encounter for a single Pokemon, is to take a step/turn at the right time.
+As you already know, in generation 6, honey and sweet scent are useless in about 90% of the places because they activate hordes. So unless you want/can use Poke Radar or Dexanv, the only way to activate an encounter for a single Pokemon, is to take a step/turn at the right time.
 
 That's what normal wild RNG is and that's why it's pretty much the trickiest kind of RNG abuse in generation 6. Also its behavior can vary depending on the location but we are gonna try to cover all possible variants and suggest some useful tips for each case.
 
-**Getting Started**
+# **Getting Started**
 
-First you need to find a frame that satisfies your requirements using the reseed method. When you find one, right click on it and **Set as Target Frame**. If you aim for a shiny and have the shiny charm, you have 3 possible identical frames to aim for so the even/odd frame will not be an issue. I am gonna RNG a super size Pumpkaboo (slot 12) at Route 16 and I had already saved in the appropriate spot. 
+First you need to find a frame that satisfies your requirements using the reseed method. When you find one, right click on it and **Set as Target Frame**. If you aim for a shiny and have the shiny charm, you have 3 possible identical frames to aim for so the even/odd frame will not be an issue. I am gonna RNG a super size Pumpkaboo [(slot 12)](https://sites.google.com/site/pokemonslots/gen-vi/x) at Route 16 and I had already saved in the appropriate spot. 
 
 ![](https://i.imgur.com/eGELNUh.png)
 
@@ -35,7 +35,7 @@ If you are planning on synchronizing the nature, check the ‘’Assume Synced�
 
 Open the Tiny Timeline Tool and set the Rate to 13 if you are in grass and to 7 everywhere else (caves, route 9, route 17 etc). If your lead's ability is Illuminate, the Rate is 26 for grass and 14 for caves. I am using a synchronizer and my area is grassy so 13 is the number I should set the Rate to.
 
-**Setting up the tool**
+# **Setting up the tool**
 
 **Very Important: The following steps will only work if you are trying normal wild RNG in the following places:**
 
@@ -57,7 +57,9 @@ According to the tool, with my current setup at frame '435510', I will get **no*
 
 Enct? is 4 (<13 which is the encounter rate so it becomes yellow and will actually trigger the encounter), Sync? is 'O' which means nature will sync and slot is 12 which is the super size Pumpkaboo I aim for. That's the perfect index for me but it appears between frames '323550' and '323710' which is way before my target (435510) so now I need to match my main Target Frame with this index.
 
-**Manipulating the TinyMT**
+# **Manipulating the TinyMT**
+
+If you already know how to do this, you can skip to ‘’Advancing to the target frame, hitting our target Pokemon‘’
 
 (Before doing anything, make sure you have got rid of the cooldown that exists after each battle. Take a few steps, 5 for grass and more for caves. In any case I use a whole repel to be sure).
 
@@ -75,7 +77,7 @@ Pretty close to my target index so that was a decent try. Let's try again. Accor
 
 Success! Frame 435510 matches to the desired index so we are done with the TinyMT part and all we need to do is advance to our frame.
 
-**Advancing to the target frame, hitting our target Pokemon**
+# **Advancing to the target frame, hitting our target Pokemon**
 
 The difficult part is done but we still need to mind a few things:
 
