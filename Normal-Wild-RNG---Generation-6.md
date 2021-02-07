@@ -93,12 +93,14 @@ Should I aim for it? No, because as you can see I only have 20 (6+14) frames ava
 ![](https://i.imgur.com/8iqMQVT.png) 
 ![](https://i.imgur.com/2AFV1oW.png) 
 ![](https://i.imgur.com/3meLKsl.png)
+![](https://i.imgur.com/0hnARzR.png)
 
 * Use the Pokémon-Amie function which also advances the TinyMT by 1 for every 2 main frames if set up correctly (once again NOT including the advances from other NPCs or your character's blinking).
 
 ![](https://i.imgur.com/utgsxSo.png)
 ![](https://i.imgur.com/8bf6IUc.png)
 ![](https://i.imgur.com/NwbzC2s.png)
+![](https://i.imgur.com/vNtgOEe.png)
 
 * If you can find it, rain also advances the TinyMT by x for every 2 main frames. X varies depending on the location but you can easily calculate it.
 
