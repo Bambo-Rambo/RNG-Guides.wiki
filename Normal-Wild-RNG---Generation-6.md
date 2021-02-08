@@ -19,7 +19,7 @@
 
 * It is recommended to be very familiar with Friend Safari RNG
 
-* This guides supposes you have already understood what TinyMT is and why it matters
+* This guide thinks you have already understood what TinyMT is and why it matters
 
 As you already know, in generation 6, honey and sweet scent are useless in about 90% of the places because they trigger hordes. So unless you want/can use Poke Radar or Dexanv, the only way to activate an encounter for a single Pokemon, is to take a step/turn at the right time. This is especially useful in OR/AS on 3DS since Dexnav has unstable delays that cannot be 100% predicted yet.
 
