@@ -100,13 +100,14 @@ After finishing the setup, simply let the frames advance and hold the **A** butt
 
 Depending on the place (as always) you may face unstable TinyMT indexes as well. For example in some routes the TinyMT advances more when you exit the bag (including exiting due to the usage of honey) and you may actually hit 1-2 indexes **after** your target sometimes so you need to check beforehand. I haven't looked into every place but it's nothing hard to figure out yourself simply by testing. 
 
-Caves have their own behavior in Hordes as well. If you are trying to RNG in an OR/AS cave, you actually hit indexes that are **before** the ones in which you use honey at and this can cause a lot of confusion and error. To set it up ‘’right‘’, set the ‘’**Party**‘’ number to 1 while you actually have 5 Pokemon in your party. As you can see in the following images, my Party consists of 5 Pokemon while the tool thinks I only have 1 and I am about to use honey at index 22.
+Caves have their own behavior in Hordes as well. If you are trying to RNG in an OR/AS cave, you actually hit indexes that are **before** the ones in which you use honey at and this can cause a lot of confusion and error. To set it up ‘’right‘’, set the ‘’**Party**‘’ number to 1 while you actually have 5 Pokemon in your party. As you can see in the following images, my Party consists of 5 Pokemon while the tool thinks I only have 1 and I am about to use honey at index 6.
 
-![](https://i.imgur.com/qeZDRCz.png)
+![](https://i.imgur.com/xq6fprN.png)
 
-![](https://i.imgur.com/84zXov6.png)
+![](https://i.imgur.com/OtAyv4s.png)
+![](https://i.imgur.com/fqPU7nZ.png)
 
-Different info between the tool and my actual setup, but still the expected result. In Victory Road, I got 5 Loudreds whose levels are (from right to left) 19,19,16,18,19, the natures synced and the 3rd one in the middle also has its Hidden Ability. This is **only** correct if using **Honey** since Sweet Scent has different setup. 
+Different info between the tool and my actual setup, but still the expected result. In Meteor Falls, I got 5 Bagons whose levels are (from right to left) 19,18,17,16,18, the natures synced and the 5th one also has its Hidden Ability. This is **only** correct if using **Honey** since Sweet Scent has different setup. 
 
 You can have different number of Pokemon in your party if you want, but keep in mind that each Pokemon advances the TinyMT by 3 with its existence. So for example, if you have 6 Pokemon you land 3 indexes **after** your current one, if you have 4 Pokemon you land 3 indexes **before** etc. In any case, the value of the ‘’**Party**‘’ box in the tool, should be set to 1.
 
