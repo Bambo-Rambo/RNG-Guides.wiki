@@ -21,13 +21,13 @@
 
 * This guide thinks you have already understood what TinyMT is and why it matters
 
-As you already know, in generation 6, honey and sweet scent are useless in about 90% of the places because they trigger hordes. So unless you want/can use Poke Radar or Dexanv, the only way to activate an encounter for a single Pokemon, is to take a step/turn at the right time. This is especially useful in OR/AS on 3DS since Dexnav has unstable delays that cannot be 100% predicted yet.
+As you already know, in generation 6, honey and sweet scent are useless in about 90% of the places because they trigger hordes. So unless you want/can use Poke Radar or Dexanv, the only way to activate an encounter for a single Pokemon, is to take a step/turn at the right time. This is especially useful in OR/AS on 3DS since Dexnav suffers unstable delays that cannot be 100% predicted yet. Understanding this guide, will make Poke Radar RNG abuse quite easier.
 
-In this guide we are going to see how to trigger an encounter like this at the desired frame. Also since Normal Wild's behavior can vary depending on the location, we are gonna try to cover all possible variants and suggest some useful tips for each case.
+We are going to see how to trigger an encounter with a single step/turn at the desired frame. Also since Normal Wild's behavior can vary depending on the location, we are gonna try to cover all possible variants and suggest some useful tips for each case.
 
 # **Getting Started**
 
-First choose ‘’Normal Wild‘’ category in the 3DS RNG Tool and use the reseed method to find a frame that satisfies your requirements about IVs and shinyness, the rest (species, nature etc) will be manipulated later. When you find it, right click on it and **Set it as Target Frame**. If you aim for a shiny and have the shiny charm, you have 3 possible identical frames to aim for so the even/odd frame issue won't cause any trouble. I am gonna RNG a super size Pumpkaboo [(slot 12)](https://sites.google.com/site/pokemonslots/gen-vi/x) at Route 16 and I had already saved in the appropriate spot. 
+First choose ‘’Normal Wild‘’ category in the 3DS RNG Tool and use the reseed method to find a frame that satisfies your requirements about IVs and shinyness, the rest (species, nature etc) will be manipulated later. When you find it, right click on it and **Set it as Target Frame**. If you are aiming for a shiny and have the shiny charm, you have 3 possible identical frames to aim for so the even/odd frame thing won't be an issue. I am going to RNG a super size Pumpkaboo [(slot 12)](https://sites.google.com/site/pokemonslots/gen-vi/x) at Route 16. 
 
 ![](https://i.imgur.com/eGELNUh.png)
 
@@ -37,14 +37,14 @@ If you are planning on synchronizing the nature later, check the ‘’Assume Sy
 
 # **Setting up the tool**
 
-Open the Tiny Timeline Tool and set the Rate to 13 if you are in grass and to 7 everywhere else (caves, route 9, route 17 etc). If your lead's ability is Illuminate, the Rate is 26 for grass and 14 for caves. I am using a synchronizer and my area is grassy so 13 is the number I should set the Rate to.
+Open the Tiny Timeline Tool and set the Rate to 13 if you are in grass and to 7 everywhere else (caves, route 17 etc). If your lead's ability is Illuminate, the Rate is 26 for grass and 14 for caves. I am using a synchronizer and my area is grassy so 13 is the number I should set the Rate to.
 
 
 **Very Important: The following steps will only work if you are trying normal wild RNG in the following places:**
 
 **X/Y: Half of the grassy areas including Route 16, Friend Safari, Route 17 (snow).**
 
-For caves and the rest of the Routes, there is a minor difference to the setup that we 're gonna see [later in the guide.](https://github.com/Bambo-Rambo/RNG-Guides/wiki/Normal-Wild-RNG---Generation-6#different-cases)
+For caves and the rest of the Routes, there are minor differences to the setup that we 're gonna see [later in the guide.](https://github.com/Bambo-Rambo/RNG-Guides/wiki/Normal-Wild-RNG---Generation-6#different-cases)
 
 **OR/AS: Everywhere**
 
@@ -52,7 +52,7 @@ Check the ‘’Consider delay’’ button and click ‘’Calibrate’’. If 
 
 This is how your screen should look like:
 
-![](https://i.imgur.com/FArEDrl.png)
+![](https://i.imgur.com/nN9QQkn.png)
 
 According to the tool, with my current setup at frame '435510', I will get **no** encounter but even if I did, I would get a lvl 36 Foongus and the nature wouldn't sync. Definitely not what I was looking for so I need to find a yellow TinyMT index, which gives me slot 12 and syncs the nature. After scrolling **up** a bit, I found the following TinyMT index: 
 
@@ -62,13 +62,13 @@ Enct? is 4 (<13 which is the encounter rate so it becomes yellow and will actual
 
 # **Manipulating the Timeline - Method 1 - Slow down the TinyMT**
 
-If you already know how to do this, you can skip to [‘’Advancing to the target frame, hitting our target Pokemon‘’](https://github.com/Bambo-Rambo/RNG-Guides/wiki/Normal-Wild-RNG---Generation-6#advancing-to-the-target-frame-hitting-our-target-pokemon)
+If you already know how to do this, you can skip to [here](https://github.com/Bambo-Rambo/RNG-Guides/wiki/Normal-Wild-RNG---Generation-6#advancing-to-the-target-frame-hitting-our-target-pokemon)
 
-(Before doing anything, make sure you have got rid of the cooldown that exists after each battle. Take a few steps, 5 for grass and more for caves. In any case I use a whole repel to be sure).
+(Before doing anything, make sure you have got rid of the cooldown that exists after each battle. Take a few steps, 5 for grass and more for caves. In any case, I waste a whole repel for this purpose).
 
 Since my desired index appears before my target, I need to stop the TinyMT from advancing, while the main frame still advances so it can catch up. Entering the bag, advances the TinyMT by 1 index and then freezes it, but exiting the bag also advances it again by a specific (although not fixed) number which is affected depending on your location. At route 16, I found out that it advances by 27 indexes approximately. 27 indexes means around **~1898 main frames**. We are taking notes of these so we can find out how many frames we need to stay inside the bag. 
 
-At this point we can calculate this number. My target frame is '435510' and the desired index appears between '323550' and '323710' so I am gonna subtract ~323570 (random choice which belongs to the range mentioned above) from 435510 and then add ~1898 which will result in 113838. That's the number of frames I will stay inside the bag. (If you are on Citra, make a save state inside the bag around 2000 frames before exiting).
+At this point we can calculate this number. My target frame is '435510' and the desired index appears between '323550' and '323710' so I am gonna subtract ~323570 (random choice which belongs to this range) from 435510 and then add ~1898 which will result in 113838. That's the number of frames I will stay inside the bag. (If you are on Citra, make a save state inside the bag around 2000 frames before exiting).
 
 So after staying inside the bag for that long, I exit and then click ‘’Calibrate’’ again and that's the result I get:
 
@@ -82,11 +82,11 @@ Success! Frame 435510 matches to the desired index so we are done with the TinyM
 
 # **Manipulating the Timeline - Method 2 - Speed up the TinyMT**
 
-Instead of searching in the previous indexes for finding the desired one, you can also scroll down and search in the next ones. My target frame is 435510 but I temporarily set this number to 600000 so the tool will expand the results. After scrolling **down** a bit, I found the following index which triggers the encounter, syncs the nature and also gives me slot 12. 
+Instead of searching in the previous indexes for finding the desired one, you can also scroll down and search in the next ones. My target frame is 435510 but I temporarily set this number to 600000 in order to get results. After scrolling **down** a bit, I found the following index which triggers the encounter, syncs the nature and also gives me slot 12. 
 
 ![](https://i.imgur.com/Zfw94l9.png)
 
-Should I aim for it? No, because as you can see I only have 20 (6+14) frames available, and placing my target frame between this range will be super difficult and time consuming. Very possible and easy on Citra with save states but still not recommended so I just keep scrolling down. After a few minutes, I still didn't find an index with the desired specs so I understand that I will need to advance the TinyMT fast no matter what and search again. Here are a few way to advance faster:
+Should I aim for it? No, because as you can see It's only hittable for 20 (6+14) frames, and placing my target frame between this range will be super difficult and time consuming. Very possible and easy on Citra with save states but still not recommended so I just keep scrolling down. After a few minutes, I still didn't find an index with the desired specs so I understand that in any case I will need to advance the TinyMT a lot and search again. Here are a few way to advance faster:
 
 * Use a Max Repel and run around the grass. Each step advances the TinyMT by 2-4 indexes (NOT including the advances from NPCs or your character's blinking).
 
@@ -118,13 +118,13 @@ Not yet done but we are getting there, I am gonna use 2 Max repels and run aroun
 
 Oops, that was a bit too much. With my current setup, my main frame (435510) overpasses the desired TiynMT and I need to do the opposite now. So I will return to the previous method to slow down the TinyMT advances.
 
-# **Advancing to the target frame, hitting our target Pokemon**
+# **Advancing to the target frame, triggering the encounter**
 
 The difficult part is done but we still need to mind a few things:
 
-* In most places on X/Y, after exiting the bag, if you close the X menu, you get a single TinyMT advancement which can make you miss your target TinyMT index unless you get rid of it. For this purpose, each time you exit the bag, I suggest quickly pressing the **X** button 2 times to close and reopen the menu in order to 'waste' this advancement.
+* In most places on X/Y, after exiting the bag, if you close the X menu, you get a single TinyMT advancement which can make you miss your target index unless you get rid of it. For this purpose, each time you exit the bag, I suggest pressing the **X** button 2 times to quickly close and reopen the menu in order to 'waste' this advancement, then calibrate.
 
-* The NPC influence in gen 6 is huge and advances the TinyMT, so you need to avoid it by staying inside the menu as much as possible and pretty much force it to become consistent (supposedly you cannot counter it at all).
+* The NPC influence in gen 6 is intense and advances the TinyMT, so you need to avoid it by staying inside the menu as much as possible and pretty much force it to become consistent (in case you cannot counter it at all).
 
 Here is my method on how to avoid these issues and hit the correct frame/index no matter what:
 
@@ -166,6 +166,8 @@ Remember that caves work differently. Also, triggering a fresh encounter 2-3 ste
 If you are trying to RNG in places like route 17, it takes some more frames to trigger the encounter so don't forget to get rid of that 1 advance we talked about in after exiting the bag.
 
 Some very noisy places, require a different approach as well. To give you an idea, take a look at the following picture showing how Route 11 works. 
+
+The best way to practice is by far abusing the **auto calibration** function. Ignore the delay part completely, auto calibrate and when you reach a yellow index, go for it and see what you get. Do that multiple times to become familiar. During this whole process, you will be using the **D-Pad** and **NOT** the circle pad, your rollers or your bicycle.
 
 ![](https://i.imgur.com/EYM5xK2.png)
 
