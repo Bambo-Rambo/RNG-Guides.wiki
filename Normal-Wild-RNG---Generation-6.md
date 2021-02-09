@@ -116,7 +116,7 @@ Not yet done but we are getting there, I am gonna use 2 Max repels and run aroun
 
 ![](https://i.imgur.com/zAEMtqC.png)
 
-Oops, that was a bit too much. With my current setup, my main frame (435510) overpasses the desired TiynMT and I need to do the opposite now. So I will return to the previous method to slow down the TinyMT advances.
+Oops, that was a bit too much. With my current setup, my main frame (435510) overpasses the desired TiynMT and I need to do the opposite now. So I will return to the [previous method](https://github.com/Bambo-Rambo/RNG-Guides/wiki/Normal-Wild-RNG---Generation-6#manipulating-the-timeline---method-1---slow-down-the-tinymt) to slow down the TinyMT advances.
 
 # **Advancing to the target frame, triggering the encounter**
 
