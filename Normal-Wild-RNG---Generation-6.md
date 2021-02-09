@@ -138,7 +138,7 @@ When you get close, press **start** and **select** to freeze the game and keep t
 ![](https://i.imgur.com/GU98zDQ.png)
 
 
-At this point, simply hold **D-pad** in a different direction than the one your character is looking at and tap **A** to make a turn. If everything's done right, you will trigger the encounter at the right frame.
+At this point, simply hold **D-pad** in a different direction than the one your character is looking at and tap **A** to make a turn. If you want to trigger the encounter by taking a step instead of turn, change the delay to 14.
 
 ![](https://i.imgur.com/pUbLWRe.png)
 ![](https://i.imgur.com/An78lh9.png)
@@ -153,4 +153,29 @@ In these locations, you actually hit the next TinyMT index than the one you make
 
 ![](https://i.imgur.com/PGKnjqD.png)
 
+# Possible Issues
+
+* You didn't get an encounter at all
+
+Failed attempts may occur due to bad setup. Make sure that you follow the exact method I described above when closing the menu. 
+
+Never forget the necessary steps to get rid of the cooldown after each battle. 5 for grass and more for caves. If you keep getting random unwanted encounters during this process, don't hesitate to consume a whole repel before setting up. 
+
+Remember that caves work differently. Also, triggering a fresh encounter 2-3 steps after the last battle sometimes, means nothing. You still need to take a lot more. 
+
+If you are trying to RNG in places like route 17, it takes some more frames to trigger the encounter so don't forget to get rid of that 1 advance we talked about in after exiting the bag.
+
+Some very noisy places, require a different approach as well. To give you an idea, take a look at the following picture showing how Route 11 works. 
+
+![](https://i.imgur.com/EYM5xK2.png)
+
+Making a turn at index **179**, actually **triggers** the encounter you were supposed to get at index **181**, does **not** sync the nature and the encounter slot is going to be **10 due to index 182** (a lvl 21 Nidorina in this case). Pretty confusing but 100% predictable. Obviously you have to ignore the ‘’Consider delay‘’ box like we do in caves.
+
+* You got an encounter with wrong characteristics
+
+See above
+
+* You sometimes hit ±1,2 frames far from your target but can't predict when
+
+When you reach your target frame do NOT press **select** again. Doing so, apparently does not change anything at first but in fact it does. If you are at frame 500 and tap select once, you will remain at 500 but this doesn't mean that both states are the same. It's the odd/even thing that affects here. Speaking of which, if you don't have the Shiny Charm, or you aim for a non shiny frame, you have to deal with odd/even frames as well. Saving can switch between odd/even but it's not super useful here since messing with the TinyMT is very likely to cause a switch again. Pcalc shows your current state (odd/even) but CitraRNG does not.
 
