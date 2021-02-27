@@ -44,7 +44,7 @@ Open the Tiny Timeline Tool and set the Rate to 13 if you are in grass and to 7 
 
 **X/Y: Half of the grassy areas including Route 16, Friend Safari, Route 17 (snow).**
 
-For caves and the rest of the Routes, there are minor differences to the setup that we 're gonna see [later in the guide.](https://github.com/Bambo-Rambo/RNG-Guides/wiki/Normal-Wild-RNG---Generation-6#different-cases)
+For caves and the rest of the Routes, there are minor differences to the setup that we 're gonna see [later in the guide.](https://github.com/Bambo-Rambo/RNG-Guides/wiki/Normal-Wild-RNG--Generation-6#different-cases)
 
 **OR/AS: Everywhere**
 
