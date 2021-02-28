@@ -112,3 +112,7 @@ Different info between the tool and my actual setup, but still the expected resu
 You can have different number of Pokemon in your party if you want, but keep in mind that each Pokemon advances the TinyMT by 3 with its existence. So for example, if you have 6 Pokemon you land 3 indexes **after** your current one, if you have 4 Pokemon you land 3 indexes **before** etc. In any case, the value of the ‘’**Party**‘’ box in the tool, should be set to 1.
 
 This setup applies to **OR/AS caves only**.
+
+Bonus: 
+
+![](https://i.imgur.com/07gG6Gi.png)
