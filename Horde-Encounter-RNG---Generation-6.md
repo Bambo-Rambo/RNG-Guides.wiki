@@ -1,3 +1,5 @@
+# **Currently searching some stuff. What you read below may be outdated.**
+
 # What you will need:
 # Tools
 * [3DS RNG Tool](https://github.com/wwwwwwzx/3DSRNGTool/releases/tag/1.0.5)
