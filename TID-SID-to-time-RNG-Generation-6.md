@@ -15,7 +15,7 @@ The tool I provide for this guide is meant to work for Citra. You can attempt th
 # Finding the appropriate date
 
 (The TID and SID in gen 6 games use only the TinyMT RNG to be generated so the main initial seed for this purpose it pretty much useless, we are not going to use it in any way).
-Delete the existing save file if you haven't already by pressing **Up + B + X simultaneously** then **close Citra**. Load it again, go to Emulation -> Configure -> System -> Clock, choose ''Fixed Time'' -> Startup time. You can set the year to whatever you like, but everything else has to be set to its initial value (1 for days, months and 0 for hours, minutes and seconds). I want my trainer card to show 2021 or later so I set the date as following:
+Delete the existing save file if you haven't already by pressing **Up + B + X simultaneously** in the loading screen then **close Citra**. Load it again, go to Emulation -> Configure -> System -> Clock, choose ''Fixed Time'' -> Startup time. You can set the year to whatever you like, but everything else has to be set to its initial value (1 for days, months and 0 for hours, minutes and seconds). I want my trainer card to show 2021 or later so I set the date as following:
 
 ![](https://i.imgur.com/xpnAeiy.png)
 
@@ -23,7 +23,7 @@ Load the game and pause in the **language select screen**. Open CitraRNG, connec
 
 ![](https://i.imgur.com/MDvhpIS.png)
 
-Open the Gen 6 TID/SID to time tool and fill all the boxes with the appropriate info. Select the game version, th year you put earlier on Citra, the desired TID and SID (max 65535 for both), the max number of advances you are willing to make and of course the 4 hex numbers you got from CitraRNG. Be very careful. Double check everything especially the year and the TinyMT state. Putting any of these wrong, will result in the tool spending a lot of time on stuff that is not supposed to, not to mention the wrong results. 
+Open the Gen 6 TID/SID to time tool and fill all the boxes with the appropriate info. Select the game version, the year you put earlier on Citra, the desired TID and SID (max 65535 for both), the max number of advances you are willing to make and of course the 4 hex numbers you got from CitraRNG. Be very careful. Double check everything especially the year and the TinyMT state. Putting any of these wrong, will result in the tool spending a lot of time on stuff that is not supposed to, not to mention the wrong results. 
 
 ![](https://i.imgur.com/pXRRoqw.png)
 
