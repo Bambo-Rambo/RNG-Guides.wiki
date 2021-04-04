@@ -6,7 +6,7 @@
 
 [CitraRNG](https://github.com/Admiral-Fish/CitraRNG/releases/tag/v3.1.0) by Admiral-Fish
 
-[Gen 6 TID/SID to time](https://drive.google.com/file/d/1BXaFUmhdKVPP5WeLVV0ymVMbJHD4ksfM/view?usp=sharing) by me
+[Gen 6 TID/SID to time](https://drive.google.com/uc?id=1BXaFUmhdKVPP5WeLVV0ymVMbJHD4ksfM&export=download) by me
 (Download .NET core if you haven't already to run the program)
 
 The tool I provide for this guide is meant to work for Citra. You can attempt this on console but expect to spend a lot of your time calibrating and manipulating your TinyMT mainly because of the millisecond accuracy when booting the game.
