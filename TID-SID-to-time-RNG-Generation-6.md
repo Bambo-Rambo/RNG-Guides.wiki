@@ -6,7 +6,7 @@
 
 [CitraRNG](https://github.com/Admiral-Fish/CitraRNG/releases/tag/v3.1.0) by Admiral-Fish
 
-[Gen 6 TID/SID to time](https://drive.google.com/u/0/uc?id=1BXaFUmhdKVPP5WeLVV0ymVMbJHD4ksfM&export=download) by me
+[Gen 6 TID/SID to time](https://github.com/Bambo-Rambo/Gen-6-TID-SID-to-time/releases) by me
 
 (Download .NET core if you haven't already to run the program). 
 
